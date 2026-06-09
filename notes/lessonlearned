@@ -1,0 +1,33 @@
+## Organizational Unit Learnings
+
+* Organizational Units group AWS accounts logically
+* OUs simplify governance and policy management
+* Multi-account structures improve security isolation
+* Production and Development environments should be separated
+* Enterprise AWS environments typically use OU-based account organization
+
+## Service Control Policy Learnings
+
+* SCPs provide organization-wide governance controls
+* SCPs act as permission guardrails
+* SCPs apply to accounts within Organizational Units
+* SCPs can restrict actions even for administrators
+* SCPs are a foundational enterprise security mechanism
+
+## IAM Identity Center Learnings
+
+* IAM Identity Center provides centralized AWS access management
+* Permission Sets define account-level permissions
+* Users can access multiple AWS accounts through a single identity
+* IAM Identity Center reduces reliance on long-term IAM users
+* Enterprise AWS environments commonly use SSO-based access models
+
+## AWS Landing Zone Learnings
+
+* AWS Organizations enables enterprise account governance
+* Organizational Units provide logical account grouping
+* Service Control Policies enforce organization-wide guardrails
+* IAM Identity Center centralizes user access management
+* Permission Sets simplify account-level permissions
+* Multi-account architectures improve security and operational control
+* Landing Zones form the foundation of enterprise AWS environments
